@@ -10,7 +10,7 @@ public class CustomerManagement extends JFrame {
     JButton saveBtn, clearBtn;
     
     public CustomerManagement() {
-        setTitle("Customer Management - 21+ Only");
+        setTitle("Customer Management - 18+ Only");
         getContentPane().setBackground(new Color(20, 20, 25));
         setLayout(null);
         

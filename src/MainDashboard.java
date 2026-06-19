@@ -40,7 +40,7 @@ public class MainDashboard extends JFrame {
         
         // Digital clock - LARGER
         JLabel timeLabel = new JLabel();
-        timeLabel.setFont(new Font("Arial", Font.BOLD, 28));
+        timeLabel.setFont(new Font("Arial", Font.BOLD, 29));
         timeLabel.setForeground(new Color(212, 175, 55));
         timeLabel.setBounds(1050, 35, 250, 40);
         Timer timer = new Timer(1000, e -> {
